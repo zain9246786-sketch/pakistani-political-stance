@@ -62,6 +62,10 @@ The `results/` folder has the per-split scores behind the paper's tables. Each r
 
 Mean macro-F1 over five splits. The full table, with SVM, CNN, RNN, LSTM and GRU, is in the paper.
 
+## License
+
+The annotations, guidelines, code and results in this repository are released under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license. You may share and adapt them for any purpose, provided you give appropriate credit by citing the paper. The license does not cover the tweets themselves, which remain subject to X's terms.
+
 ## Citation
 
 If you use this dataset, please cite the paper above. Full citation details will be added when it is published.
